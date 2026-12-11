@@ -1,5 +1,7 @@
 # Real-Time Chat App
 
+**Repository:** https://github.com/suryanshuverma0/chat-app
+
 A simple real-time chat application built with:
 
 - **Backend:** Node.js, Express, MongoDB (Mongoose), Socket.IO, JWT authentication
@@ -22,7 +24,7 @@ A simple real-time chat application built with:
 ## Project Structure
 
 ```
-Task/
+chat-app/
 ├── backend/
 │   ├── src/
 │   │   ├── config/db.js            # MongoDB connection
@@ -56,8 +58,8 @@ Task/
 ### 1. Clone the project
 
 ```bash
-git clone <your-repo-url>
-cd Task
+git clone https://github.com/suryanshuverma0/chat-app.git
+cd chat-app
 ```
 
 ### 2. Backend
